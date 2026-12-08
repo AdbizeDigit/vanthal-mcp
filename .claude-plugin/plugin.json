@@ -1,0 +1,11 @@
+{
+  "name": "vanthal",
+  "displayName": "Vanthal",
+  "version": "1.0.0",
+  "description": "Run a small business from Claude with Vanthal: today's sales and cash, who owes you, what to restock, appointments and team tasks, with real data. In Spanish for Latin American SMBs.",
+  "author": { "name": "Vanthal", "url": "https://vanthal.com", "email": "contacto@vanthal.com" },
+  "homepage": "https://vanthal.com/docs/mcp",
+  "privacyPolicyUrl": "https://vanthal.com/privacidad",
+  "license": "MIT",
+  "keywords": ["pyme", "small-business", "sales", "cash", "inventory", "latam", "argentina"]
+}

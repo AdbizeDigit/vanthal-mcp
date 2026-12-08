@@ -1,0 +1,12 @@
+{
+  "name": "vanthal",
+  "description": "Vanthal for Claude: your small business data, sales and tasks.",
+  "owner": { "name": "Vanthal", "email": "contacto@vanthal.com" },
+  "plugins": [
+    {
+      "name": "vanthal",
+      "source": "./",
+      "description": "Run a small business from Claude with Vanthal: today's sales and cash, who owes you, what to restock, appointments and team tasks, with real data."
+    }
+  ]
+}

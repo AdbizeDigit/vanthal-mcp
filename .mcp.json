@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vanthal": {
+      "type": "http",
+      "url": "https://vanthal.com/api/mcp"
+    }
+  }
+}

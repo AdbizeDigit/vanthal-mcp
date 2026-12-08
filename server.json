@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vanthal/vanthal",
+  "description": "Sales, cash, stock, restocking, collections, appointments and tasks of a business in Vanthal.",
+  "title": "Vanthal",
+  "version": "1.3.0",
+  "websiteUrl": "https://vanthal.com/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vanthal.com/api/mcp",
+      "headers": [
+        {
+          "description": "Optional: Bearer followed by a Vanthal assistant key (vth_...). Without it, the server answers 401 and clients sign in with OAuth 2.1 (PKCE, dynamic client registration)",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
