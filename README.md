@@ -9,7 +9,7 @@ Vanthal es el sistema de gestión con IA para pymes de Latinoamérica. Con este 
 - **Endpoint:** `https://vanthal.com/api/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a key created by the owner in Vanthal › Asistentes conectados
 - **Scopes:** read only («consulta») or read and write («consulta y carga»), chosen by the owner when connecting
-- **Official MCP Registry:** `com.vanthal/vanthal` (see [server.json](server.json))
+- **Official MCP Registry:** `com.vanthal/vanthal`
 - **Docs:** https://vanthal.com/docs/mcp
 
 This repository holds the public listing of the server and the Claude plugin. The server itself is hosted by Vanthal; nothing runs on your computer.
