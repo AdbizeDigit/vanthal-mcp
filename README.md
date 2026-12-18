@@ -7,49 +7,16 @@ Connect it to Claude, ChatGPT, Cursor, VS Code or any MCP client and ask about y
 Vanthal es el sistema de gestión con IA para pymes de Latinoamérica. Con este servidor MCP le preguntás a tu asistente de IA por tu negocio y te contesta con los datos reales de tu Vanthal.
 
 - **Endpoint:** `https://vanthal.com/api/mcp` (Streamable HTTP)
-- **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a `Bearer vth_...` key created by the owner in Vanthal › Asistentes conectados
+- **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a key created by the owner in Vanthal › Asistentes conectados
 - **Scopes:** read only («consulta») or read and write («consulta y carga»), chosen by the owner when connecting
 - **Official MCP Registry:** `com.vanthal/vanthal` (see [server.json](server.json))
 - **Docs:** https://vanthal.com/docs/mcp
 
-This repository holds the public listing of the server and the Claude plugin. The server itself is hosted by Vanthal; there is nothing to install or run.
+This repository holds the public listing of the server and the Claude plugin. The server itself is hosted by Vanthal; nothing runs on your computer.
 
 ## Connect
 
-### Claude (claude.ai, Desktop, Cowork)
-
-Settings › Connectors › Add custom connector › `https://vanthal.com/api/mcp`, then sign in with your Vanthal owner account.
-
-### Claude Code
-
-```
-claude mcp add --transport http vanthal https://vanthal.com/api/mcp
-```
-
-Or install the plugin, which adds the connector plus skills and a command:
-
-```
-/plugin install vanthal --marketplace AdbizeDigit/vanthal-mcp
-```
-
-### ChatGPT
-
-Settings › Apps & Connectors › Create, with the URL `https://vanthal.com/api/mcp` and OAuth.
-
-### Cursor, VS Code, Windsurf and other clients
-
-```json
-{
-  "mcpServers": {
-    "vanthal": {
-      "type": "http",
-      "url": "https://vanthal.com/api/mcp"
-    }
-  }
-}
-```
-
-Clients without OAuth can send the header `Authorization: Bearer vth_...` with a key from Vanthal › Asistentes conectados.
+Add `https://vanthal.com/api/mcp` as a remote MCP server in Claude, ChatGPT or any MCP client, then sign in with your Vanthal owner account and choose read only or read and write. Step-by-step instructions for each client are at https://vanthal.com/docs/mcp.
 
 ## Tools
 
@@ -106,7 +73,7 @@ Through MCP Vanthal never withdraws cash, records expenses, charges cards, issue
 
 ## Claude plugin
 
-The repository root is also a Claude plugin: the connector (`.mcp.json`), four skills (`negocio-hoy`, `cobranza`, `reposicion`, `cargar-ventas`) and the command `/vanthal:resumen`.
+The repository root is also a Claude plugin: the Vanthal connector, four skills (`negocio-hoy`, `cobranza`, `reposicion`, `cargar-ventas`) and the command `/vanthal:resumen`.
 
 ## Requirements and links
 
