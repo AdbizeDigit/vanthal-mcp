@@ -64,7 +64,6 @@ Clients without OAuth can send the header `Authorization: Bearer vth_...` with a
 | `ver_variantes` | Stock of a product that comes in variants (sizes, colors) |
 | `ver_reposicion` | What to restock and from which supplier |
 | `comparar_proveedores` | Products sold by two or more suppliers, with each cost and the best option |
-| `ver_cobranza` | Who owes money and who to collect from first |
 | `cuenta_corriente` | Customer running accounts (write scope can add a charge; never records payments) |
 | `simular` | What-if on real numbers: prices, costs, fixed expenses, closing days, volume. Only calculates |
 | `ver_gestion` | Live records of the company's modules (stock, orders, jobs, courses) |
@@ -95,7 +94,7 @@ Clients without OAuth can send the header `Authorization: Bearer vth_...` with a
 
 ## Safety
 
-Through MCP Vanthal never moves money, records payments or expenses, charges cards, issues invoices, deletes, approves, or touches Finance, HR, Legal or Management records. Everything written appears in Vanthal's activity log with an undo button, and the owner can revoke any connection in «Asistentes conectados».
+Through MCP Vanthal never withdraws cash, records expenses, charges cards, issues invoices, deletes records, approves anything, or edits Finance, HR, Legal or Management records. With write access it can record income only as part of a sale or an appointment (a counter sale, a deposit, or an appointment's payment), add a charge to a customer's account, move or cancel appointments, edit customer, order and lead records, and draft purchase orders without sending them. Everything written appears in Vanthal's activity log with an undo button, and the owner can revoke any connection in «Asistentes conectados».
 
 ## Examples
 
